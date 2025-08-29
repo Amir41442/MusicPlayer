@@ -98,7 +98,6 @@
     <Compile Include="Core\PropertyChanged.cs" />
     <Compile Include="Core\RelayCommand.cs" />
     <Compile Include="MVVM\Model\Song.cs" />
-    <Compile Include="MVVM\ViewModel\Converter\TimeSpanToDoubleConverter.cs" />
     <Compile Include="MVVM\ViewModel\Converter\TimeSpanToStringConverter.cs" />
     <Compile Include="MVVM\ViewModel\MainWindowViewModel.cs" />
     <Compile Include="MVVM\View\MainWindow.xaml.cs">
